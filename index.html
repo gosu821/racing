@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#0a0c0f" />
   <title>Midnight Apex</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%230a0c0f'/%3E%3Cpath d='M5 25 14 7h5l-9 18zM17 25l5-10 6 10z' fill='%23ffa23a'/%3E%3C/svg%3E" />
-  <script type="module" crossorigin src="./build/index-DedDJW4r.js"></script>
-  <link rel="stylesheet" crossorigin href="./build/index-BDx9xco3.css">
+  <script type="module" crossorigin src="./build/index-2KJL9whZ.js"></script>
+  <link rel="stylesheet" crossorigin href="./build/index-DWq4masX.css">
 </head>
 <body data-screen="boot">
   <canvas id="gl"></canvas>
@@ -65,13 +65,15 @@
     <ol id="feed" aria-live="polite"></ol>
     <div id="net"><span id="n-ping"></span><span id="n-fps"></span><span id="n-players"></span><button id="copy-hud" class="link">Copy join link</button><button id="menu-btn" class="link">Menu</button></div>
     <div id="big" aria-live="assertive"></div>
+    <ol id="stunts" aria-live="polite"></ol>
+    <div id="slide"><b></b><span>Drift</span></div>
     <div id="wrongway">Wrong way</div>
     <svg id="map" viewBox="0 0 100 100" aria-hidden="true"></svg>
     <div id="dash">
+      <div id="rank"><b>1</b><span></span></div>
       <div id="speed"><b>0</b><span>km/h</span></div>
-      <div id="gear">1</div>
       <svg id="rev" viewBox="0 0 300 60" aria-hidden="true"></svg>
-      <div class="meter nitro"><i id="nitro"></i></div>
+      <div class="meter nitro"><i id="nitro"></i><u id="zone"></u></div>
       <div class="meter hull"><i id="hull"></i></div>
       <div id="state"></div>
     </div>
@@ -80,13 +82,13 @@
       <div id="quick"></div>
     </div>
     <div id="keys"></div>
-    <div id="touch"><div><button data-touch="left" aria-label="Steer left">◀</button><button data-touch="right" aria-label="Steer right">▶</button></div><div><button data-touch="drift">Drift</button><button data-touch="brake">Brake</button><button data-touch="nitro" class="hot">Nitro</button></div></div>
+    <div id="touch"><div><button data-touch="left" aria-label="Steer left">◀</button><button data-touch="right" aria-label="Steer right">▶</button></div><div><button data-touch="drift">Drift</button><button data-touch="nitro" class="hot">Nitro</button></div></div>
   </div>
 
   <section id="results" aria-label="Results">
     <p id="res-kicker"></p>
     <h2 id="res-title"></h2>
-    <table><thead><tr><th></th><th>Driver</th><th>Laps</th><th>Takedowns</th><th>Best lap</th><th>Top speed</th></tr></thead><tbody id="res-rows"></tbody></table>
+    <table><thead><tr><th></th><th>Driver</th><th>Laps</th><th>Knockdowns</th><th>Best lap</th><th>Top speed</th></tr></thead><tbody id="res-rows"></tbody></table>
     <div class="actions"><button id="rematch" class="solid big">Rematch</button><button id="to-garage" class="ghost">Change car</button><span id="res-note"></span></div>
   </section>
 
